@@ -69,7 +69,7 @@ export default function ContactPage() {
     {
       icon: Phone,
       title: "Call Us",
-      details: ["+1 (615) 457-9792"],
+      details: ["+1 (208) 450-6374"],
     },
     {
       icon: Mail,

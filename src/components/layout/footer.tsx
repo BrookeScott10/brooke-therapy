@@ -83,7 +83,7 @@ export default function Footer() {
             <h4 className="font-serif text-lg mb-4">Contact Us</h4>
             <ul className="space-y-2 text-spa-cream/70 text-sm">
               <li>Available for both Incall & Outcall</li>
-              <li>+1 (615) 457-9792</li>
+              <li>+1 (208) 450-6374</li>
               <li>sdbrooke1005@gmail.com</li>
             </ul>
           </div>
