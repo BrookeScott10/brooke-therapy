@@ -264,7 +264,7 @@ export const reviews: Review[] = [
     id: 24,
     name: "Aaron R",
     initials: "AR",
-    date: "2026-10-23",
+    date: "2026-12-11",
     review:
       "Really enjoyed my session. Brooke was very nice and made me feel comfortable.",
     rating: 5,
@@ -276,7 +276,7 @@ export const reviews: Review[] = [
     id: 25,
     name: "Jason T",
     initials: "JT",
-    date: "2026-11-08",
+    date: "2026-12-12",
     review:
       "I booked pretty late but everything went smooth. definitely becoming a regular.",
     rating: 5,
@@ -288,7 +288,7 @@ export const reviews: Review[] = [
     id: 26,
     name: "Michelle ",
     initials: "MT",
-    date: "2026-11-06",
+    date: "2026-12-13",
     review:
       "She was friendly and professional. Had a really good experience overall.",
     rating: 5,
@@ -302,7 +302,7 @@ export const reviews: Review[] = [
     id: 27,
     name: "Weston ",
     initials: "MT",
-    date: "2026-10-02",
+    date: "2026-12-14",
     review:
       "Relaxing and exactly what I needed, thank you Brooke.",
     rating: 5,
@@ -314,7 +314,7 @@ export const reviews: Review[] = [
     id: 28,
     name: "Christian ",
     initials: "MT",
-    date: "2026-11-08",
+    date: "2026-12-14",
     review:
       "I was a little nervous being a first timer but she honestly made it easy. Great experience.",
     rating: 5,
@@ -328,7 +328,7 @@ export const reviews: Review[] = [
     id: 29,
     name: "Robert Lewis ",
     initials: "RL",
-    date: "2026-9-25",
+    date: "2026-12-15",
     review:
       "Everything was easy from booking to the session. She’s really sweet and easy to talk to.",
     rating: 5,
@@ -339,7 +339,7 @@ export const reviews: Review[] = [
     id: 30,
     name: " Lizzy K",
     initials: "LK",
-    date: "2026-10-4",
+    date: "2026-12-16",
     review:
       " Had a great time. Very comfortable atmosphere and she was really nice. Will book again",
     rating: 5,
@@ -352,7 +352,7 @@ export const reviews: Review[] = [
     id: 31,
     name: "Charles",
     initials: "C",
-    date: "2026-10-26",
+    date: "2026-12-17",
     review:
       " Booked late on a whim and it still worked out perfectly. Brooke made the whole thing super chill.",
     rating: 5,
@@ -367,7 +367,7 @@ export const reviews: Review[] = [
     id: 32,
     name: " Megan M",
     initials: "MM",
-    date: "2026-10-28",
+    date: "2026-12-18",
     review:
       "First time trying something like this and she put me at ease right away. Booking was straightforward too.",
     rating: 5,
@@ -379,7 +379,7 @@ export const reviews: Review[] = [
     id: 33,
     name: "Oscar Juarez",
     initials: "OJ",
-    date: "2026-11-02",
+    date: "2026-12-19",
     review:
       " Smooth process from start to finish. Brooke’s genuine and easygoing — conversation just flowed. ",
     rating: 5,
@@ -391,7 +391,7 @@ export const reviews: Review[] = [
     id: 34,
     name: " Joe L",
     initials: "JL",
-    date: "2026-10-15",
+    date: "2026-12-20",
     review:
       "Was a bit nervous going in but she was really welcoming.",
     rating: 5,
@@ -406,7 +406,7 @@ export const reviews: Review[] = [
     id: 35,
     name: " Edger Cooper",
     initials: "EC",
-    date: "2026-10-22",
+    date: "2026-12-20",
     review:
       " Definitely scheduling another one soon.",
     rating: 5,
@@ -418,7 +418,7 @@ export const reviews: Review[] = [
     id: 36,
     name: " Barbara",
     initials: "B",
-    date: "2026-10-05",
+    date: "2026-12-21",
     review:
       " Late booking but no issues at all. She’s sweet, professional, and just easy to be around. Solid session.",
     rating: 5,
@@ -431,7 +431,7 @@ export const reviews: Review[] = [
     id: 37,
     name: "Andrew Teyer",
     initials: "AT",
-    date: "2026-11-05",
+    date: "2026-12-21",
     review:
       " Really positive vibe from the start. Booking was quick and Brooke was friendly and made the whole thing relaxed. Looking forward to the next one.​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
     rating: 5,
@@ -444,7 +444,7 @@ export const reviews: Review[] = [
     id: 38,
     name: "Wilson",
     initials: "W",
-    date: "2026-09-10",
+    date: "2026-12-22",
     review:
       "Everything matched her description perfectly. One of the better experiences I’ve had.​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​",
     rating: 5,
@@ -456,7 +456,7 @@ export const reviews: Review[] = [
     id: 39,
     name: "Tom",
     initials: "T",
-    date: "2026-09-15",
+    date: "2026-12-23",
     review:
       "She was warm, affectionate, and made everything feel comfortable.​",
     rating: 5,
@@ -470,7 +470,7 @@ export const reviews: Review[] = [
     id: 40,
     name: "Tim",
     initials: "T",
-    date: "2026-09-20",
+    date: "2026-12-24",
     review:
       "Only minor downside was she had to leave a bit earlier than planned, but still worth it.​",
     // rating: 5,
@@ -484,7 +484,7 @@ export const reviews: Review[] = [
     id: 41,
     name: "George",
     initials: "G",
-    date: "2026-09-22",
+    date: "2026-12-25",
     review:
       "Very playful personality, arrived on time, and made the evening enjoyable from start to finish.​",
     rating: 4.5,
@@ -498,7 +498,7 @@ export const reviews: Review[] = [
     id: 42,
     name: "Lucas",
     initials: "L",
-    date: "2026-09-22",
+    date: "2026-12-26",
     review:
       "She looked even better in person than her photos.​",
     rating: 5,
@@ -512,7 +512,7 @@ export const reviews: Review[] = [
     id: 43,
     name: "Jay Will",
     initials: "JW",
-    date: "2026-09-24",
+    date: "2026-12-26",
     review:
       "Super friendly, great conversation, and the whole experience felt natural and relaxed. Highly recommend if you’re looking for someone classy and attentive.",
     rating: 5,
